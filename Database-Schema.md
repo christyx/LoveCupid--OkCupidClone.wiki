@@ -1,3 +1,1 @@
-
-[db.pdf](https://github.com/christyx/LoveCupid--OkCupidClone/files/10069731/db.pdf)
-![](https://github.com/christyx/LoveCupid--OkCupidClone/files/10069731/db.pdf)![](file:///Users/christyxiu/Desktop/db.pdf)
+![Untitled](https://user-images.githubusercontent.com/98840063/203383780-e763730f-df85-48fb-bfe7-7513bcb2eedd.png)
