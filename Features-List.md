@@ -4,16 +4,23 @@ LoveCupid is a full-stack application clone of OkCupid, an online dating website
 
 ## 1. New account creation, login, and guest/demo login
 
-## 2. Browse and search other users by location and ‘looking for’
-* User can search for other users on the main page
+## 2. Personality questions (full CRUD)
+* Login users can fill out the personality question form. 
+* Login users can read and edit the answers after they submit the form.
+* Login users can delete their personality question form.
 
-## 3. Messaging (full CRUD)
+## 3. Like and match with other users (full CRUD)
+* Login users can Like other users' profiles.
+* Login users can delete the like.
+* Login users get a match when they like each other.
+
+## 4. Messaging
 * Live messaging between two users.
 * Login users can send, update, read and delete messages.
 
-## 4. Personality questions (full CRUD)
-* Login users can create, edit, read and delete their personality question form. 
+## 5. Browse and search other users by location and age
+* User can search for other users on the main page
 
-## 5. Match percentages based on question answers
+## 6. Match percentages based on question answers
 * Users can know their matching score with others by answering questions.
 
