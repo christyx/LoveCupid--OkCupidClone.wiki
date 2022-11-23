@@ -26,6 +26,15 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
     * So that I can easily log out to keep my information secure.
+## Personality Questions
+* As a logged in user, I can answer questions
+  * So people knows more about me
+  * I want to edit my answers after submission and delete the questions I answered if I want to. 
+## Like and match with other users
+* As a logged in user, I can like 
+
+
+
 ## Browse Other Users
 * As a logged in user, I want to see other users' profile
   *  While on the main page:
