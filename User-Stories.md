@@ -7,7 +7,7 @@
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
-## Log in
+## Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the /login page:
     * I would like to be able to enter my email and password on a laid-out form.
@@ -30,7 +30,7 @@
 * As a logged-in user, I can create my profile
   * So people know more about me
   * I want to edit my answers after submission and delete the questions I answered if I want to. 
-## Like and dislike other users
+## Like And Dislike Other Users
 * As a logged-in user, I can send likes to other users
 * As a logged-in user, I can also cancel my likes of other users
 ## Browse Other Users
@@ -50,6 +50,6 @@
 * As a logged-in user, I can answer questions
   * So people know more about me
   * I want to choose to answer the questions, edit my answers and delete the questions I answered if I want to. 
-## Match percentages based on question answers
+## Match Percentages Based On Question Answers
 * As a logged-in user, I want to see how other people answer the questions
   * So I can tell if that person is a good fit for me 
