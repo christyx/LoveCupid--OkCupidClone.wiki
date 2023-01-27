@@ -15,6 +15,12 @@ LoveCupid is a full-stack application clone of OkCupid, an online dating website
 * Login users can delete their likes.
 * Login users can review the users they liked.
 
+## 4. Blog (CRUD)
+* Login users can see other people's posts on what happens.
+* Login users can create their own blogs with text and picture. 
+* Login users can edit their posts.
+* Login users can delete their own posts.
+
 ## 4. Messaging
 * Messaging between two users.
 * Login users can send, update, read and delete messages.
