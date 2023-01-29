@@ -39,17 +39,16 @@
     * I can see the pictures and names of other users.
   *  While on other person's individual page:
     * I can see more details about that person.
-## Search Other Users By age
-* As a logged-in user, I want to be able to filter other users
-  * who match my age preference
-## Messaging
-* As a logged-in user, I want to message the person I have matched with
-  * I want to be able to send messages, edit messages and also delete an individual message
-  * I want to get their responses in real-time
+## See Others' Blogs
+* As a logged-in user, I want to connect with my potential lover by blogs
+  *  I can view what they share
+  *  I can share things I want them to see. 
+  *  I can edit and delete my blogs.
 ## Personality Questions
 * As a logged-in user, I can answer questions
-  * So people know more about me
-  * I want to choose to answer the questions, edit my answers and delete the questions I answered if I want to. 
+  * I want to choose to answer the questions
+  * I want to edit my answers and delete the questions I answered. 
 ## Match Percentages Based On Question Answers
-* As a logged-in user, I want to see how other people answer the questions
-  * So I can tell if that person is a good fit for me 
+* As a logged-in user, I want to see how other people match my personality
+  * I want to see the match percentage based on questions answered
+  * If I change my answer, my match percentage will automatically change. 
