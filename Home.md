@@ -5,3 +5,5 @@ LoveCupid is a full-stack application clone of OkCupid, an online dating website
 [Datebase Schema](https://github.com/christyx/LoveCupid--OkCupidClone/wiki/Database-Schema)
 
 [Features List](https://github.com/christyx/LoveCupid--OkCupidClone/wiki/Features-List)
+
+[User Stories](https://github.com/christyx/LoveCupid--OkCupidClone/wiki/User-Stories)
