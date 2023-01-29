@@ -21,11 +21,11 @@ LoveCupid is a full-stack application clone of OkCupid, an online dating website
 * Login users can edit their posts.
 * Login users can delete their own posts.
 
-## 5. Personality questions
+## 5. Personality questions (CRUD)
 * Login users can fill out the personality question form. 
 * Login users can read and edit the answers after they submit the form.
 * Login users can delete their personality question form.
 
-## 6. Match percentage
+## 6. Match percentage 
 * Based on the personality questions answered, users can see their match percentage with others.
 * Once their answers change, the match percentage will update too. 
