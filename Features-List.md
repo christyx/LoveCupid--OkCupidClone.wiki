@@ -1,6 +1,6 @@
 # MVP Feature List
 
-LoveCupid is a full-stack application clone of OkCupid, an online dating website where users can browse other users' profiles, like or dislike other users, and create, update and delete their own profiles.
+LoveCupid is a full-stack application clone of OkCupid, an online dating website where users can browse people's name, picture, age, hometown, work and bio, like or dislike other users, create, update and delete their own profiles, view other users' blogs, post, edit and delete blogs for themselves, answer personality questions to see the match percentage with others, and update and delete the answer of personality questions.
 
 ## 1. New account creation, login, and demo login
 
@@ -21,18 +21,11 @@ LoveCupid is a full-stack application clone of OkCupid, an online dating website
 * Login users can edit their posts.
 * Login users can delete their own posts.
 
-## 4. Messaging
-* Messaging between two users.
-* Login users can send, update, read and delete messages.
-
 ## 5. Personality questions
 * Login users can fill out the personality question form. 
 * Login users can read and edit the answers after they submit the form.
 * Login users can delete their personality question form.
 
-## 6. Filter other users by age
-* User can filter other users by age on the main page
-
-## 7. Match percentages based on question answers
-* Users can know their matching score with others by answering questions.
-
+## 6. Match percentage
+* Based on the personality questions answered, users can see their match percentage with others.
+* Once their answers change, the match percentage will update too. 
